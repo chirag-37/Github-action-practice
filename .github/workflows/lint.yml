@@ -7,11 +7,11 @@ on:
 jobs:
   code:
     runs-on: ubuntu-latest
-  steps:
-    - name: Checkout/Clone the code
-     uses: actions/checkout@v7
+    steps:
+      - name: Checkout/Clone the code
+        uses: actions/checkout@v7
      
-    - name: Install Linter
-     uses: pip install ruff
+      - name: Install Linter
+        run: pip install ruff
   
     
