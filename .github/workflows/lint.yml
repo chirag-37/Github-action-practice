@@ -8,10 +8,9 @@ jobs:
   code:
     runs-on: ubuntu-latest
   steps:
-      # this step will clone the code of the current batch
     - name: Checkout/Clone the code
      uses: actions/checkout@v7
-     # this step will install the linter
+     
     - name: Install Linter
      uses: pip install ruff
   
